@@ -1,61 +1,48 @@
-<div align="center"> 
-  
-![header](https://capsule-render.vercel.app/api?type=wave&color=auto&height=300&section=header&text=ノーマルさん&fontSize=90)
+<!-- 아래 1~4 중 마음에 드는 것 하나만 남기고 나머지 블록은 지우세요. -->
 
-<br>
-<br>
+<div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=550&pause=1000&random=false&width=435&lines=Let+me+introduce+myself+Jeongkyu+Kim)](https://git.io/typing-svg)
-<br>
+**1. Terminal typing**
 
-<h3> 👀 Default Tools 👀 </h3>
-<!-- Image [badge 2] -->
-<!-- framework -->
-<a href="https://code.visualstudio.com">
-<img alt= "Visualstudio" src="https://img.shields.io/badge/visualstudio-5C2D91?style=for-the-badge&logo=Visualstudio&logoColor=white"/></a>
-<a href="https://diagrams.net">
-<img alt= "Diagramsdotnet" src="https://img.shields.io/badge/diagramsdotnet-F08705?style=for-the-badge&logo=Diagramsdotnet&logoColor=white"/> </a>
-<br>
+<img src="assets/terminal.svg" alt="Jeongkyu Kim, AI Engineer at Nongshim Data System. AI Gateway, LLM Agents, RAG, AWS." width="840">
 
-<h3> 🧑🏻‍💻 Cowork Tools 🧑🏻‍💻 </h3>
-<a href="https://www.notion.so/ko-kr">
-<img alt= "Notion" src="https://img.shields.io/badge/notion-000000?style=for-the-badge&logo=Notion&logoColor=white"/> </a>
-<a href="https://github.com">
-<img alt= "Github" src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=Github&logoColor=white"/> </a>
-<a href="https://bitbucket.org">
-<img alt= "Bitbucket" src="https://img.shields.io/badge/bitbucket-0052CC?style=for-the-badge&logo=Bitbucket&logoColor=white"/> </a>
-<a href="https://slack.com/intl/ko-kr">
-<img alt= "Slack" src="https://img.shields.io/badge/slack-4A154B?style=for-the-badge&logo=Slack&logoColor=white"/> </a>
-<br>
+**2. Name banner**
 
-<h3> ⚒️ Tech Stack ⚒️ </h3>
-<!-- Program -->
-<a href="https://www.python.org/downloads">
-<img alt= "Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"/></a>
-<a href="https://www.w3schools.com/tags/tag_comment.asp">
-<img alt= "HTML" src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=Anaconda&logoColor=white"/></a>
-<a href="https://www.w3schools.com/css/default.asp">
-<img alt= "CSS3" src="https://img.shields.io/badge/css3-1572B6?style=for-the-badge&logo=CSS3&logoColor=white"/></a>
-<a href="https://www.w3schools.com/js/">
-<img alt= "JavaScript" src="https://img.shields.io/badge/javascript-F7DF1E?style=for-the-badge&logo=Javascript&logoColor=white"/></a>
-<a href="https://www.oracle.com">
-<img alt= "Oracle" src="https://img.shields.io/badge/oracle-F80000?style=for-the-badge&logo=Oracle&logoColor=white"/></a>
-<a href="https://www.mysql.com">
-<img alt= "Mysql" src="https://img.shields.io/badge/mysql-4479A1?style=for-the-badge&logo=Mysql&logoColor=white"/></a>
-<br>
+<img src="assets/banner.svg" alt="Jeongkyu Kim, AI Engineer. AI Gateway, LLM Agents, RAG, AWS." width="840">
 
-<h3> 🏗️ Infra 🏗️ </h3>
-<!-- Infra -->
-<a href="https://www.centos.org">
-<img alt= "Centos" src="https://img.shields.io/badge/centos-262577?style=for-the-badge&logo=Centos&logoColor=white"/></a>
-<a href="https://ubuntu.com">
-<img alt= "Ubuntu" src="https://img.shields.io/badge/ubuntu-E95420?style=for-the-badge&logo=Ubuntu&logoColor=white"/></a>
-<a href="https://www.docker.com">
-<img alt= "Docker" src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white"/></a>
-<a href="https://www.anaconda.com">
-<img alt= "ANACONDA" src="https://img.shields.io/badge/anaconda-44A833?style=for-the-badge&logo=HTML5&logoColor=white"/></a>
-<br>
-<br>
-<hr>
-<br>
+**3. Contribution snake**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/regular94/regular94/output/snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/regular94/regular94/output/snake.svg" alt="Snake eating my contribution graph" width="840">
+</picture>
+
+**4. 3D contribution graph**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/regular94/regular94/output/profile-night-rainbow.svg">
+  <img src="https://raw.githubusercontent.com/regular94/regular94/output/profile-green-animate.svg" alt="3D contribution graph" width="840">
+</picture>
+
 </div>
+
+## Hi, I'm Jeongkyu Kim (김정규)
+
+AI engineer at **Nongshim Data System** in Seoul.
+I build AI gateways and agent services with Python, LangGraph and LiteLLM on AWS.
+Before that I spent four years on bioinformatics pipelines and on-site system delivery for hospitals in Korea and Japan.
+
+### Selected work
+
+- **nAI-Gateway**: a LiteLLM-based gateway that puts access, budgets and cost tracking for company LLM use in one place.
+- **Internal RAG chatbot**: a LangGraph agent on LibreChat that searches policy documents and answers with the cited page highlighted.
+- **NGS pipelines on AWS**: moved legacy analysis pipelines to EC2, S3 and Step Functions, cutting turnaround from 14 days to 7.
+- **LIMS deployment automation**: Docker-based installer for air-gapped hospital sites, cutting setup from about 7 days to 30-40 minutes.
+
+### Stack
+
+`Python` `LangGraph` `LiteLLM` `FastAPI` `AWS` `Docker` `Snakemake` `MariaDB` `Linux`
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/jkkim1009) · [Email](mailto:regular4950@naver.com)

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="840" height="220" role="img" aria-label="Jeongkyu Kim. AI Engineer. AI Gateway, LLM Agents, RAG, AWS.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1b33"/><stop offset="1" stop-color="#123a6b"/></linearGradient>
+<linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#5eead4" stop-opacity="0"/><stop offset=".5" stop-color="#5eead4" stop-opacity=".22"/><stop offset="1" stop-color="#5eead4" stop-opacity="0"/></linearGradient>
+<clipPath id="card"><rect x="1" y="1" width="838" height="218" rx="14"/></clipPath>
+<pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#ffffff" opacity=".09"/></pattern>
+</defs>
+<style>
+.n{font:700 52px "Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#f8fafc;letter-spacing:.5px}
+.r{font:600 19px "Segoe UI",-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif;fill:#5eead4;letter-spacing:3px}
+.s{font:400 15px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#b6c6e0}
+.up{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.a1{animation-delay:.2s} .a2{animation-delay:.7s} .a3{animation-delay:1.2s}
+.line{transform-origin:60px 0;transform:scaleX(0);animation:grow .9s .9s cubic-bezier(.2,.7,.2,1) forwards}
+.sw{animation:sweep 6s 2s ease-in-out infinite}
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes sweep{0%{transform:translateX(-420px)}60%,100%{transform:translateX(900px)}}
+</style>
+<g clip-path="url(#card)">
+<rect width="840" height="220" fill="url(#bg)"/>
+<rect width="840" height="220" fill="url(#dots)"/>
+<rect class="sw" x="0" y="0" width="360" height="220" fill="url(#sweep)" transform="translate(-420 0)"/>
+</g>
+<rect x="1" y="1" width="838" height="218" rx="14" fill="none" stroke="#24385c" stroke-width="1.5"/>
+<text x="60" y="78" class="r up a1">AI ENGINEER</text>
+<text x="60" y="134" class="n up a2">Jeongkyu Kim</text>
+<rect class="line" x="60" y="152" width="96" height="3" rx="1.5" fill="#5eead4"/>
+<text x="60" y="184" class="s up a3">AI Gateway  ·  LLM Agents  ·  RAG  ·  AWS</text>
+</svg>
