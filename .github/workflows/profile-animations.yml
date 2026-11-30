@@ -1,7 +1,7 @@
 name: Profile animations
 
-# Builds the contribution snake and the 3D contribution graph once a day
-# and publishes them to the "output" branch, which README.md links to.
+# Builds the contribution snake once a day
+# and publishes it to the "output" branch, which README.md links to.
 on:
   schedule:
     - cron: "0 18 * * *"   # 03:00 KST
@@ -26,15 +26,6 @@ jobs:
           outputs: |
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
-
-      - name: 3D contribution graph
-        uses: yoshi389111/github-profile-3d-contrib@latest
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-
-      - name: Collect files
-        run: cp profile-3d-contrib/profile-night-rainbow.svg profile-3d-contrib/profile-green-animate.svg dist/
 
       - name: Publish to output branch
         uses: crazy-max/ghaction-github-pages@v4
